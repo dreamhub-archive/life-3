@@ -1,0 +1,28 @@
+// DM Environment file for LIFE 3.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: main.dm
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "Grids"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include <crispy\fullban\fullban.dme>
+#include " main.dm"
+#include "admin.dm"
+#include "client.dm"
+#include "interface.dm"
+#include "mob.dm"
+#include "music.dm"
+#include "procs.dm"
+// END_INCLUDE
+
