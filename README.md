@@ -19,7 +19,7 @@ A demonstration rather than a game — there is nothing to win.
 | **Contents** | 7 source files · 2 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/life-3
+https://atomixentertainment.org/life-3
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
